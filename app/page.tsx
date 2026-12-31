@@ -22,7 +22,7 @@ export default function Page() {
 
   return (
     <main className="min-h-screen bg-white text-[#250a06] selection:bg-[#f0ab60] selection:text-[#250a06]">
-      <HouseLoader />
+      {/* <HouseLoader /> */}
 
       <HeaderSection onOpenWaitlist={handleOpenWaitlist} />
 
